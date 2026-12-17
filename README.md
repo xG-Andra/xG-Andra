@@ -1,9 +1,9 @@
-<h1 align="center">Hi 👋, I'm Andra</h1>
-<h3 align="center">A passionate software engineer from Sleman Regency, Special Region of Yogyakarta, Indonesia</h3>
+<h1 align="center">My Repo's Greeting You!</h1>
+<h3 align="center">A passionate computer science student from Sleman Regency, Special Region of Yogyakarta, Indonesia</h3>
 
-- Young stud at [SMK Negeri 2 Yogyakarta.](https://www.smk2-yk.sch.id/)
+- Senior stud at [SMK Negeri 2 Yogyakarta.](https://www.smk2-yk.sch.id/)
 
-- I’m currently learning **ai agents, prompting properly, computer science, cyber security, and finance.**
+- I’m currently learning **various AI agents, cyber security, and a bit finance.**
 
 - Fun fact **I can get addicted to reading books or playing games.**
 
